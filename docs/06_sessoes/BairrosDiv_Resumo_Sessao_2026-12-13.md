@@ -32,6 +32,12 @@
 - **ATV-06 Feito:** PR #1 com merge do PO; o app v1.1 está no ar (cache v2; o cache v1 foi limpo no navegador do teste).
 - O `inicializar_pc.cmd` da raiz do PC já cumpriu o papel e pode ser apagado (fica fora do Git).
 
+## Guia de Instalação (~12h15)
+
+- Mensagem de divulgação com o passo a passo para Android e iPhone, aprovada pelo PO, guardada em
+  `docs/03_produto_e_marca/BairrosDiv_Guia_Instalacao_v1.0` (.md com o texto para copiar + .pdf com a prévia do
+  WhatsApp, o QR code do link e as dúvidas comuns). QR code também em `BairrosDiv_QR_Code_v1.0.png`.
+
 ## Próximos passos
 
 1. PO: depois do merge deste fechamento, rodar `scripts\sincronizar_pc.cmd`.

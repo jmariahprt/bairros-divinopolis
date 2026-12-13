@@ -10,6 +10,7 @@ decisão do PO (DEC-02). Em caso de dúvida, este documento manda.
 | raiz | **O app** (código servido pelo GitHub Pages): `index.html`, `manifest.webmanifest`, `sw.js`, `icones/`, `.nojekyll` · e a configuração: `README.md`, `CLAUDE.md`, `CHANGELOG.md`, `.gitignore`, `.gitattributes` |
 | `scripts/` | Espelho do PC, verificação de segredos, vetorização das regiões |
 | `docs/00_governanca` | Convenções, NOMENCLATURA, Índice de Versões, Decisões, Mapa de Migração, LEIA_PRIMEIRO |
+| `docs/03_produto_e_marca` | Textos para quem usa e divulga o app: Guia de Instalação, QR code |
 | `docs/04_tecnico` | Documentação técnica do app |
 | `docs/05_cronograma` | Plano de Atividades |
 | `docs/06_sessoes` | Resumos de sessão |
@@ -17,7 +18,7 @@ decisão do PO (DEC-02). Em caso de dúvida, este documento manda.
 | `_arquivo/` | Versões superadas, nas mesmas seções de `docs/` (nunca editar nem apagar) |
 | `_entrada/` | Só no PC, fora do Git: o que chegou e ainda não foi tratado |
 
-As seções 01, 02 e 03 não são usadas. Os números são fixos em todos os projetos e não são reaproveitados.
+As seções 01 e 02 não são usadas. Os números são fixos em todos os projetos e não são reaproveitados.
 
 ## 2. Nome dos arquivos
 

@@ -16,6 +16,7 @@ No Android, toque em "Instalar no celular". No iPhone, Compartilhar → "Adicion
 | `index.html`, `manifest.webmanifest`, `sw.js`, `icones/` | O app (publicado da branch `main`) |
 | `scripts/` | Espelho do PC, verificação de segredos, vetorização das regiões |
 | `docs/00_governanca/` | LEIA_PRIMEIRO, Convenções, NOMENCLATURA, Decisões, Índice de Versões, Mapa de Migração |
+| `docs/03_produto_e_marca/` | Guia de Instalação (mensagem pronta para enviar) e QR code do link |
 | `docs/04_tecnico/` | Documentação técnica |
 | `docs/05_cronograma/` | Plano de Atividades |
 | `docs/06_sessoes/` | Resumos de sessão |
