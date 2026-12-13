@@ -1,0 +1,31 @@
+# --- Segredos (nunca no repositório; o repositório é PÚBLICO e vai para o GitHub Pages)
+.env
+.env.*
+secrets/
+*.pem
+*.key
+*token*
+*credencia*
+*credential*
+*secret*
+*senha*
+*password*
+
+# --- Regra de arquivamento: o Git guarda o histórico, então nada de zip
+*.zip
+
+# --- O que chegou e ainda não foi tratado (padrão de pastas) e o atalho de uso único da raiz
+_entrada/
+/inicializar_pc.cmd
+
+# --- Lixo de sistema e do Office
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*
+*.tmp
+*.lnk
+
+# Python
+__pycache__/
+*.pyc

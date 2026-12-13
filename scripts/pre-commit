@@ -1,0 +1,4 @@
+#!/bin/sh
+# Instalado em .git/hooks/ pelo scripts/inicializar_repositorio.cmd. Bloqueia commit com segredo.
+if command -v python >/dev/null 2>&1; then PY=python; else PY=python3; fi
+exec "$PY" scripts/verificar_segredos.py --staged
