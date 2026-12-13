@@ -25,8 +25,14 @@
 - **ATV-01 Feito:** o "Centro" da região 9 é o centro de um distrito de Divinópolis; o app mantém "Centro (distrito)" (DEC-04 Tomada).
 - **ATV-04 Descartada:** a sigla BDV (**B**airros de **D**i**V**inópolis) fica só na NOMENCLATURA deste repositório (DEC-05).
 
+## Fechamento (~12h10)
+
+- **ATV-05 Feito:** o PO rodou o `inicializar_pc.cmd`; a pasta `G:\!jmariah_2k26\divinopolis\mapa` é um clone na `dev`,
+  com os 35 arquivos do repositório no tamanho certo e os 5 originais em `_entrada\`.
+- **ATV-06 Feito:** PR #1 com merge do PO; o app v1.1 está no ar (cache v2; o cache v1 foi limpo no navegador do teste).
+- O `inicializar_pc.cmd` da raiz do PC já cumpriu o papel e pode ser apagado (fica fora do Git).
+
 ## Próximos passos
 
-1. PO: duplo clique em `G:\!jmariah_2k26\divinopolis\mapa\inicializar_pc.cmd` (uma vez) → "pasta do mapa inicializada" (ATV-05).
-2. PO: merge do PR `dev → main` da SES-01 (ATV-06); o Claude confere o app v1.1 no ar.
-3. ATV-02 e ATV-03 no Plano.
+1. PO: depois do merge deste fechamento, rodar `scripts\sincronizar_pc.cmd`.
+2. ATV-02 (malha oficial) e ATV-03 (localidades rurais) no Plano, quando o PO quiser.
