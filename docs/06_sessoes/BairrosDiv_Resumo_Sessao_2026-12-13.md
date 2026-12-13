@@ -20,8 +20,13 @@
 - **ACH-02:** o `bairros divino.txt` cita São Vicente, que não está em nenhuma lista do mapa. O PO confirmou que é só uma
   lista de interesse (fica em `_entrada\`).
 
+## Decisões do PO às 12h05
+
+- **ATV-01 Feito:** o "Centro" da região 9 é o centro de um distrito de Divinópolis; o app mantém "Centro (distrito)" (DEC-04 Tomada).
+- **ATV-04 Descartada:** a sigla BDV (**B**airros de **D**i**V**inópolis) fica só na NOMENCLATURA deste repositório (DEC-05).
+
 ## Próximos passos
 
 1. PO: duplo clique em `G:\!jmariah_2k26\divinopolis\mapa\inicializar_pc.cmd` (uma vez) → "pasta do mapa inicializada" (ATV-05).
 2. PO: merge do PR `dev → main` da SES-01 (ATV-06); o Claude confere o app v1.1 no ar.
-3. ATV-01 a ATV-04 no Plano.
+3. ATV-02 e ATV-03 no Plano.

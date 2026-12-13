@@ -80,7 +80,7 @@ O app fica na raiz (código, como nas Convenções); a documentação segue o pa
 - **Ajustes feitos nos nomes:**
   - grafia corrigida: Niterói, Nossa Senhora de Lourdes, São Cristóvão, Nova Suíça, Santa Lúcia, São João de Deus, Vivendas das Exposições, Nossa Senhora das Graças;
   - "Cod. Recanto das Águas" virou "Cond. Recanto das Águas";
-  - o "Centro" da região 9 virou **"Centro (distrito)"**, para não confundir com o Centro da região 1. É uma suposição (DEC-04, Proposta; ATV-01).
+  - o "Centro" da região 9 virou **"Centro (distrito)"**, para não confundir com o Centro da região 1. Confirmado pelo PO: é o centro de um distrito de Divinópolis (DEC-04, 13/12).
 - **Repetições que já estão na fonte (mantidas):** Chácaras Belo Horizonte (regiões 2 e 11), São Miguel (5 e 6), Chácaras Santa Mônica (9 e 10).
 
 ## 5. Limitações conhecidas

@@ -9,8 +9,8 @@ Atualizado em 13/12/2026 (SES-01) · Regra: **toda versão nova atualiza esta p�
 | raiz | **App (PWA)** | **v1.1** · cache `bairros-div-v2` | `index.html`, `manifest.webmanifest`, `sw.js`, `icones/` | Vigente na `dev` (13/12); publicado no merge do PR (DEC-02). Na `main`: v1.0 (cache v1) |
 | raiz | CLAUDE.md | v1.0 | `CLAUDE.md` | Vigente (13/12) |
 | raiz | Scripts | — | `scripts/` | `sincronizar_pc.cmd`, `inicializar_pc.cmd`, `verificar_segredos.py` + `pre-commit`, `vetorizar_regioes.py` (13/12) |
-| 00 | Convenções · Decisões · Mapa de Migração · LEIA_PRIMEIRO | v1.0 | `.md` | Vigente (13/12) · Decisões até DEC-05 |
-| 00 | NOMENCLATURA | v1.0 (+ linha BDV) | `NOMENCLATURA.md` | Cópia do padrão comum; a linha BDV ainda precisa ir para os outros repositórios (ATV-04) |
+| 00 | Convenções · Decisões · Mapa de Migração · LEIA_PRIMEIRO | v1.0 | `.md` | Vigente (13/12) · Decisões até DEC-05 (DEC-04 e DEC-05 tomadas) |
+| 00 | NOMENCLATURA | v1.0 (+ linha BDV) | `NOMENCLATURA.md` | Cópia do padrão comum + a linha BDV, que existe só aqui (DEC-05) |
 | 04 | Documentação Técnica | **v1.1** | `BairrosDiv_Documentacao_Tecnica_v1.1.md` + `.pdf` | Vigente (13/12) |
 | 05 | Plano de Atividades | v1.0 | `BairrosDiv_Plano_de_Atividades_v1.0.md` | Vigente (13/12) |
 | 06 | Resumo de sessão | SES-01 | `BairrosDiv_Resumo_Sessao_2026-12-13.md` | 13/12 |

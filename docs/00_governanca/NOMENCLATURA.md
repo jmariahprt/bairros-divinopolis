@@ -53,5 +53,5 @@ da seção 2.
 
 Projeto criado em 13/12/2026 já no padrão: não há códigos antigos a migrar.
 
-**Pendência comum (ATV-04):** a linha da sigla **BDV** na seção 3 entrou primeiro aqui. Ela deve ser copiada para a
-NOMENCLATURA dos outros repositórios na próxima versão de cada um, para o arquivo voltar a ser igual em todos.
+**Diferença em relação aos outros repositórios (DEC-05, decisão do PO em 13/12 12h05):** a linha da sigla **BDV** na
+seção 3 existe só nesta cópia. A sigla é particular deste projeto e não vai para a NOMENCLATURA dos outros repositórios.
